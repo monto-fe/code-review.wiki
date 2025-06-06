@@ -23,3 +23,6 @@
 
 - 需要在[DeepSeek](platform.deepseek.com)注册账号。
 - 充值金额，获取[API Key](https://platform.deepseek.com/api_keys)。
+
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/d10d96b8-22bb-4540-8fde-8daee8adf305" />
+
